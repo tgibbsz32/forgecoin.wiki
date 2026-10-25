@@ -2,6 +2,7 @@
 
 - [Wiki home](Home)
 - [Mainnet specifications](Network-Specifications)
+- [FCMP++ & cross-chain privacy](FCMP-and-Cross-Chain-Privacy)
 - [Tokenomics](Tokenomics)
 - [Governance protocol](Governance)
 - [Software and uses](Applications-and-Software)

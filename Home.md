@@ -8,6 +8,7 @@
 
 | Area | What is documented |
 | --- | --- |
+| [FCMP++ & cross-chain privacy roadmap](FCMP-and-Cross-Chain-Privacy) | Native FCMP++/CARROT upgrade, curve-tree database, private block-trading research and separate Solana settlement |
 | [Mainnet specifications](Network-Specifications) | Native blockchain, privacy model, addresses, ports, proof of work, block timing, difficulty, maturity and network isolation |
 | [FRG tokenomics](Tokenomics) | Miner issuance, 50M emission reference, 0.20 FRG tail, block rewards, fees and fair-launch restrictions |
 | [Governance protocol](Governance) | Independent full-node authority, proposed ten-seat chamber, qualified miner bonds, elections and change controls |

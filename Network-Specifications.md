@@ -1,5 +1,7 @@
 # ForgeCoin native mainnet specifications
 
+**FCMP++ update:** The newly requested FCMP++/CARROT migration is a **future fresh-mainnet release requirement** that has not been integrated. Current candidate parameters below do **not** mean the chain supports full-chain membership proofs. See [FCMP++ and cross-chain privacy development](FCMP-and-Cross-Chain-Privacy).
+
 **Scope:** the **proposed independent ForgeCoin fresh-mainnet candidate**, not the Monero blockchain and not ForgeCoin's older development chain. Parameters below are **exactly specified development targets where recorded**, but **not frozen or activated** until consensus audits and release approval.
 
 ## Proposed network identity
