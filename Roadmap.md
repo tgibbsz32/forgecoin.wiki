@@ -1,10 +1,6 @@
 # ForgeCoin native-network roadmap
 
-**Planning baseline: October 25, 2026.** This roadmap contains **actual native L1, wallet, mining, explorer, pool and governance implementation workstreams**. It separates release-blocking native FCMP++/CARROT development from **future** Solana bridge, confidential block trading and related governance research, and does not announce target launch dates.
-
-## FCMP++ privacy-first development decision
-
-The project now targets **FCMP++ full-chain membership proofs and CARROT wallet support** before a fresh ForgeCoin mainnet is approved. This requires a pinned upstream source port, curve-tree/LMDB consensus integration, historical ring-signature verification for pre-activation transactions, wallet scanning/recovery, and full mempool revalidation at the upgrade boundary. Neither FCMP++ nor CARROT is implemented in the released ForgeCoin network. **The technical migration and security audit are release blockers**, not completed features. See the [FCMP++ and cross-chain privacy roadmap](FCMP-and-Cross-Chain-Privacy) and [draft PR #100](https://github.com/tgibbsz32/forgecoin/pull/100).
+**Planning baseline: October 25, 2026.** This roadmap contains **actual native L1, wallet, mining, explorer, pool and governance implementation workstreams**. It intentionally omits speculative trading/token-bridge/yield projects, and does not announce target launch dates.
 
 ## Stage 1 — Approve the standalone PoW mainnet (release-blocking)
 
@@ -54,14 +50,8 @@ The project now targets **FCMP++ full-chain membership proofs and CARROT wallet 
 
 **Completion gate:** explicit charter ratification, proved technical eligibility, verified independent election process and published limited authorities. **Not met.** Native bonding is not staking yield or proof-of-stake consensus.
 
-## Stage 6 — Private cross-chain trading and interoperability (future development)
-
-Design independently reviewed **peer-to-peer native FRG ↔ Solana scriptless atomic swaps** for SOL and original-program SPL USDC, with tested claim/refund security, and a **separate optional TSS/MPC-secured private-order trading venue**. Candidate components include Solana PDA escrow, reviewed FCMP++/CARROT cross-chain key constructions, threshold vaults for the optional venue, authenticated blind relayers, private matching, MEV-aware settlement and transparent basis-point fees. Neither on-chain Solana escrow nor FCMP++ swaps are implemented. The privacy coin's transaction confidentiality does not automatically make Solana swaps private. See [the proposed architecture](FCMP-and-Cross-Chain-Privacy), documented in [draft PR #101](https://github.com/tgibbsz32/forgecoin/pull/101).
-
-The proposed **55M original-program SPL utility-token allocation** (4M sale, 1M participation incentives, 50M future reserve) remains economically distinct from any fully FRG-collateralized wFRG claim unless a separately approved rights-and-reserves design proves otherwise. Neither public sales nor a synthetic stablecoin, vault, bridge, private trade venue, or binding staking system is presently activated.
-
 ## Explicitly excluded from this committed roadmap
 
-The withdrawn treasury-at-genesis premine, unbacked claims presented as wrapped FRG, synthetic stablecoin issuance without lawful reserve/redemption design, guaranteed exchange liquidity, fabricated trading activity and evasion of financial controls are not authorized. Future Solana bridge and private-trading **research is now included above**, with independent approval and security/legal gates before production.
+No treasury-at-genesis premine, secondary mining token, Solana wrapper/bridge, smart-contract yield or guaranteed exchange liquidity is in the implementation plan being published here. Any later such project needs separate approval and risk analysis.
 
 **Detailed references:** [Owner decisions](https://github.com/tgibbsz32/forgecoin/blob/main/docs/OWNER_POLICY_DECISIONS_2026-10-24.md) · [Original engineering roadmap](https://github.com/tgibbsz32/forgecoin/blob/main/ROADMAP.md) · [Pool implementation plan](https://github.com/tgibbsz32/forgecoin/blob/main/docs/POOL_EXPLORER_IMPLEMENTATION_PLAN.md).

@@ -45,8 +45,4 @@ A ratified charter must specify, **before a binding vote**:
 
 Compatible changes can ship via normal repository review. A **consensus-changing proposal** requires rationale, code diff, test vectors, security/economic review, advance activation notice, reproducible binary signatures/hashes, and communication to operators, miners, exchanges and users. Independently run full nodes choose which software to accept. Disagreement can result in a chain split. Governance cannot grant an administrator emergency master key or new currency supply outside consensus.
 
-## Future cross-chain governance and custody
-
-The privacy-network roadmap now includes research into **TSS/MPC-threshold custody** for cross-chain vaults and separately controlled FRG/USDC/SOL treasury funds. These are future custody mechanisms, **not** authority for representatives or bondholders to issue FRG, override PoW, mint a stablecoin, spend bridge collateral, or bypass lawful review. The proposed 55M SPL-token allocation is not ratified governance voting power. Final custody approvals, issuance policies, staking rights and regulatory treatment require dedicated decisions. See [FCMP++ and cross-chain privacy development](FCMP-and-Cross-Chain-Privacy).
-
 **Primary source:** [Governance Charter](https://github.com/tgibbsz32/forgecoin/blob/main/governance-charter.md) · [Native upgrade policy](https://github.com/tgibbsz32/forgecoin/blob/main/GOVERNANCE.md) · [Owner decisions](https://github.com/tgibbsz32/forgecoin/blob/main/docs/OWNER_POLICY_DECISIONS_2026-10-24.md).
