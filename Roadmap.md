@@ -56,9 +56,9 @@ The project now targets **FCMP++ full-chain membership proofs and CARROT wallet 
 
 ## Stage 6 — Private cross-chain trading and interoperability (future development)
 
-Design a separately security-reviewed **FRG-backed bridge** and private-order trading system. Candidate components include TSS/MPC-threshold vaults, authenticated blind relayers, proof-based claims, private order matching, MEV-aware SOL/USDC settlement, and transparent basis-point fees. The privacy coin's transaction confidentiality does not automatically make Solana swaps private. See [the proposed architecture](FCMP-and-Cross-Chain-Privacy), documented in [draft PR #101](https://github.com/tgibbsz32/forgecoin/pull/101).
+Design independently reviewed **peer-to-peer native FRG ↔ Solana scriptless atomic swaps** for SOL and original-program SPL USDC, with tested claim/refund security, and a **separate optional TSS/MPC-secured private-order trading venue**. Candidate components include Solana PDA escrow, reviewed FCMP++/CARROT cross-chain key constructions, threshold vaults for the optional venue, authenticated blind relayers, private matching, MEV-aware settlement and transparent basis-point fees. Neither on-chain Solana escrow nor FCMP++ swaps are implemented. The privacy coin's transaction confidentiality does not automatically make Solana swaps private. See [the proposed architecture](FCMP-and-Cross-Chain-Privacy), documented in [draft PR #101](https://github.com/tgibbsz32/forgecoin/pull/101).
 
-The proposed **55M standard SPL utility-token allocation** (4M sale, 1M participation incentives, 50M future reserve) remains economically distinct from any fully FRG-collateralized wFRG claim unless a separately approved rights-and-reserves design proves otherwise. Neither public sales nor a synthetic stablecoin, vault, bridge, private trade venue, or binding staking system is presently activated.
+The proposed **55M original-program SPL utility-token allocation** (4M sale, 1M participation incentives, 50M future reserve) remains economically distinct from any fully FRG-collateralized wFRG claim unless a separately approved rights-and-reserves design proves otherwise. Neither public sales nor a synthetic stablecoin, vault, bridge, private trade venue, or binding staking system is presently activated.
 
 ## Explicitly excluded from this committed roadmap
 
